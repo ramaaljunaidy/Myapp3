@@ -1,0 +1,29 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "chatbot-28765",
+          "appId": "1:452570329171:android:f49600b33a0f5b70eb96a6",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "chatbot-28765",
+          "configurations": {
+            "android": "1:452570329171:android:f49600b33a0f5b70eb96a6",
+            "ios": "1:452570329171:ios:bcfe66841f1b8fa8eb96a6",
+            "macos": "1:452570329171:ios:bcfe66841f1b8fa8eb96a6",
+            "web": "1:452570329171:web:c45a7f023ba432d1eb96a6",
+            "windows": "1:452570329171:web:5f2f3fbef0c84a0eeb96a6"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "rules": "lib/firestore.rules",
+    "indexes": "lib/firestore.indexes.json"
+  }
+}
